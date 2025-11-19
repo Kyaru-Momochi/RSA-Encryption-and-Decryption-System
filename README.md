@@ -35,11 +35,12 @@ RSA 算法过程：
 
 切换回加密界面，输入明文后点击加密，系统自动加载**对方的公钥**输出密文
 
-![image-20251119160007223](E:\作业留档\大二下学期\2022036143530 黄俊业 RSA加解密系统\仓库\RSA-Encryption-and-Decryption-System\image-20251119160007223.png)
+<img width="601" height="303" alt="image-20251119160007223" src="https://github.com/user-attachments/assets/02a50c8a-156e-4390-ae87-8745b66550ca" />
 
 点击复制密文，发送给你的通讯对象
 
 来到解密界面，输入对方发来的密文，点击解密即可得到明文
 
-![image-20251119160236488](E:\作业留档\大二下学期\2022036143530 黄俊业 RSA加解密系统\仓库\RSA-Encryption-and-Decryption-System\image-20251119160236488.png)
+<img width="599" height="263" alt="image-20251119160236488" src="https://github.com/user-attachments/assets/6fdeadab-e2ad-44d3-a6a5-b10a2ecc94de" />
+
 
